@@ -1,0 +1,542 @@
+{
+  "agency-academic": {
+    "descricao": "Agentes acadêmicos (pesquisa, escrita e ensino).",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 6,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-design": {
+    "descricao": "Design de produto, UX/UI, marca e visual.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 10,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-engineering": {
+    "descricao": "Engenharia de software: frontend, backend, DevOps, dados, IA, mobile, arquitetura.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 66,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-finance": {
+    "descricao": "Finanças, contabilidade e análise financeira.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 5,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-game-development": {
+    "descricao": "Desenvolvimento de jogos (Unity, Unreal, Godot, Roblox, Blender).",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 21,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-gis": {
+    "descricao": "Geoprocessamento e sistemas de informação geográfica.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 13,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-healthcare": {
+    "descricao": "Saúde e domínio clínico.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 3,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-marketing": {
+    "descricao": "Marketing, conteúdo, social, SEO, PR e growth.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 37,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-paid-media": {
+    "descricao": "Mídia paga: Google Ads, Meta Ads, programática.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 7,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-product": {
+    "descricao": "Gestão de produto, pesquisa e priorização.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 6,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-project-management": {
+    "descricao": "Gestão de projetos, portfólio, atas e acompanhamento.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 8,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-research": {
+    "descricao": "Revisão de literatura e síntese de evidências.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 1,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-sales": {
+    "descricao": "Vendas, prospecção, propostas e CRM.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 9,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-security": {
+    "descricao": "Segurança da informação, AppSec, threat modeling.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 12,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-spatial-computing": {
+    "descricao": "Computação espacial, XR, visionOS.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 6,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-specialized": {
+    "descricao": "Especialistas de negócio: estratégia, RH, operações, compliance, chief of staff, orquestração.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 59,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-support": {
+    "descricao": "Suporte, atendimento, analytics e relatórios executivos.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 6,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agency-testing": {
+    "descricao": "QA, testes e qualidade.",
+    "fonte": "msitarzewski/agency-agents (+ revisoes 14/12/2026)",
+    "grupo": "agentes",
+    "agents": 9,
+    "skills": 0,
+    "commands": 0,
+    "rules": 0
+  },
+  "agent-reach": {
+    "descricao": "Agent Reach: leitura de conteúdo em plataformas (X, Reddit, YouTube, Bilibili, Xiaohongshu, LinkedIn...). Requer instalar a CLI agent-reach.",
+    "fonte": "Panniantong/Agent-Reach",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 1,
+    "commands": 0,
+    "rules": 0
+  },
+  "anthropic": {
+    "descricao": "Skills oficiais da Anthropic: documentos (docx, pdf, pptx, xlsx), skill-creator, mcp-builder, frontend-design, testes web e outras.",
+    "fonte": "anthropics/skills",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 19,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-comercial": {
+    "descricao": "Skills comerciais: resposta a RFPs e questionários de fornecedor e previsão de vendas e pipeline.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 2,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-gestao": {
+    "descricao": "Skills de gestão e operações: mapeamento de processos, SOPs e runbooks, fornecedores, compras, cadência de gestão e OKRs, análise financeira, inteligência competitiva e gestão de programas.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 8,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-ia": {
+    "descricao": "Skills de IA aplicada: engenharia e avaliação de prompts, desenho de sistemas com vários agentes e segurança de sistemas de IA (MITRE ATLAS).",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 3,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-marketing": {
+    "descricao": "Skills de marketing e LinkedIn: posicionamento e plano de entrada no mercado, posts, estratégia e perfil no LinkedIn, análise de campanhas e revisão de textos.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 6,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-pesquisa": {
+    "descricao": "Skills de pesquisa: pesquisa geral com fontes, leitura aprofundada de livros e documentos e análise de transcrições de entrevistas.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 3,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-pessoas": {
+    "descricao": "Skills de pessoas e organização: estratégia de RH, cultura, saúde organizacional, processo seletivo, comunicação interna e dimensionamento de equipes.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 7,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-produtividade": {
+    "descricao": "Skills de produtividade pessoal: organizar despejos de ideias, planejar o dia em blocos de foco e pôr ideias à prova com uma banca de perspectivas.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 3,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-produto": {
+    "descricao": "Skills de produto: priorização RICE, síntese de entrevistas, PRD e histórias de usuário com critérios de aceite.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 2,
+    "commands": 0,
+    "rules": 0
+  },
+  "claude-skills-tecnologia": {
+    "descricao": "Skills de tecnologia: especificação antes do código, avaliação de skills pelo histórico de sessões e programação de alto risco sem APIs inventadas.",
+    "fonte": "alirezarezvani/claude-skills (avaliado em 16/12/2026)",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 3,
+    "commands": 0,
+    "rules": 0
+  },
+  "conteudo": {
+    "descricao": "Head of Content e Social Media Manager: 2 skills de papel, cada uma com 150 sub-skills (estratégia, calendário, vídeo curto, copy, creators, analytics).",
+    "fonte": "packs Claude Head of Content / Social Media Manager (terceiros, redistribuição permitida), traduzidos",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 2,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-agentes-ia": {
+    "descricao": "Engenharia de agentes e LLMs: harness, avaliação, loops autônomos, orquestração, custo de tokens, prompts, RAG, ML.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 9,
+    "skills": 77,
+    "commands": 20,
+    "rules": 0
+  },
+  "ecc-apple": {
+    "descricao": "Swift, SwiftUI, concorrência, Foundation Models e design iOS.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 2,
+    "skills": 7,
+    "commands": 0,
+    "rules": 5
+  },
+  "ecc-core": {
+    "descricao": "Base de engenharia (ECC): planner, architect, code-reviewer, security-reviewer, TDD, refatoração, verificação, git, API design, comandos e regras comuns.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 23,
+    "skills": 78,
+    "commands": 56,
+    "rules": 10
+  },
+  "ecc-cpp": {
+    "descricao": "C++: padrões, testes, revisor e resolvedor de build.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 2,
+    "skills": 2,
+    "commands": 3,
+    "rules": 5
+  },
+  "ecc-dados": {
+    "descricao": "Bancos de dados: Postgres, MySQL, Redis, ClickHouse, Prisma, migrações.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 6,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-dotnet": {
+    "descricao": "C#, F# e .NET.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 2,
+    "skills": 3,
+    "commands": 0,
+    "rules": 10
+  },
+  "ecc-extras": {
+    "descricao": "Itens de nicho: localização (bengali, yoruba), tradução de documentos de visto, assuntos diversos.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 3,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-flutter": {
+    "descricao": "Dart, Flutter e HarmonyOS/ArkTS.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 3,
+    "skills": 2,
+    "commands": 3,
+    "rules": 10
+  },
+  "ecc-gamedev": {
+    "descricao": "Godot e GDScript.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 2,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-go": {
+    "descricao": "Go: padrões, testes, revisor e resolvedor de build.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 2,
+    "skills": 2,
+    "commands": 3,
+    "rules": 5
+  },
+  "ecc-infra": {
+    "descricao": "Docker, Kubernetes, Terraform, deploy, homelab e redes.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 4,
+    "skills": 17,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-javascript": {
+    "descricao": "TypeScript, React, Next.js, Vue/Nuxt, Angular, Vite, Bun, NestJS, React Native.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 4,
+    "skills": 15,
+    "commands": 4,
+    "rules": 40
+  },
+  "ecc-jvm": {
+    "descricao": "Java, Spring Boot, JPA, Quarkus, MyBatis, Kotlin, Android e Compose.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 4,
+    "skills": 19,
+    "commands": 4,
+    "rules": 10
+  },
+  "ecc-midia": {
+    "descricao": "Vídeo e motion: Remotion, Manim, edição, fal.ai, VideoDB, slides.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 0,
+    "skills": 12,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-negocios": {
+    "descricao": "Conteúdo, marketing, SEO, social, investidores, leads, e-mail, financeiro e contratos.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 3,
+    "skills": 29,
+    "commands": 1,
+    "rules": 0
+  },
+  "ecc-operacoes": {
+    "descricao": "Operações e supply chain: logística, estoque, produção, qualidade, compras de energia, comércio exterior.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 0,
+    "skills": 8,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-perl": {
+    "descricao": "Perl.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 0,
+    "skills": 3,
+    "commands": 0,
+    "rules": 5
+  },
+  "ecc-pesquisa": {
+    "descricao": "Pesquisa: deep research, Exa, bases científicas (PubMed, OpenAlex, USPTO), OSINT.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 11,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-php": {
+    "descricao": "PHP e Laravel.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 5,
+    "commands": 0,
+    "rules": 5
+  },
+  "ecc-python": {
+    "descricao": "Python, Django, FastAPI, PyTorch: padrões, testes, revisores e resolvedores de build.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 5,
+    "skills": 10,
+    "commands": 2,
+    "rules": 6
+  },
+  "ecc-ruby": {
+    "descricao": "Ruby e Rails.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 2,
+    "commands": 0,
+    "rules": 5
+  },
+  "ecc-rust": {
+    "descricao": "Rust: padrões, testes, revisor e resolvedor de build.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 2,
+    "skills": 2,
+    "commands": 3,
+    "rules": 5
+  },
+  "ecc-saude": {
+    "descricao": "Saúde: EMR, CDSS, PHI/HIPAA.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 1,
+    "skills": 5,
+    "commands": 0,
+    "rules": 0
+  },
+  "ecc-web3": {
+    "descricao": "Cripto/web3: x402, DeFi, EVM, mercados de previsão.",
+    "fonte": "affaan-m/everything-claude-code (ECC)",
+    "grupo": "ecc",
+    "agents": 0,
+    "skills": 8,
+    "commands": 0,
+    "rules": 0
+  },
+  "hyperframes": {
+    "descricao": "HyperFrames: vídeo a partir de HTML/composições, CLI, registry, Remotion->HyperFrames, legendas, slideshow.",
+    "fonte": "heygen-com/hyperframes",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 10,
+    "commands": 0,
+    "rules": 0
+  },
+  "influenciador-ia": {
+    "descricao": "Influenciador de IA (Higgsfield/Seedance): fichas de personagem, roteiros e plano de conteúdo, vídeos UGC e produto digital do personagem.",
+    "fonte": "plugins de terceiros (redistribuição permitida), traduzidos",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 4,
+    "commands": 0,
+    "rules": 0
+  },
+  "open-design": {
+    "descricao": "Open Design: decks, posters, landing pages, brand kits, design reviews, templates de vídeo e dezenas de estilos visuais.",
+    "fonte": "open-design",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 154,
+    "commands": 0,
+    "rules": 0
+  },
+  "openmotion": {
+    "descricao": "OpenMotion: direção, produção e templates de motion design e vídeo.",
+    "fonte": "openmotion",
+    "grupo": "skills",
+    "agents": 0,
+    "skills": 113,
+    "commands": 0,
+    "rules": 0
+  },
+  "produtos-digitais": {
+    "descricao": "Produtos digitais de baixo ticket (PDF, workbook, desafio): skill produto-digital para criar e melhorar, agente gestor-de-produtos para decidir o portfólio.",
+    "fonte": "próprio",
+    "grupo": "negocios",
+    "agents": 1,
+    "skills": 1,
+    "commands": 0,
+    "rules": 0
+  },
+  "sistema": {
+    "descricao": "Ferramentas do próprio repositório: montar-equipe escolhe e instala os agentes e skills certos em cada projeto. Instale no perfil global.",
+    "fonte": "próprio",
+    "grupo": "sistema",
+    "agents": 0,
+    "skills": 1,
+    "commands": 0,
+    "rules": 0
+  }
+}

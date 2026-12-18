@@ -1,0 +1,151 @@
+ID,Skill,Responsabilidade,Para que serve,Quando usar,Passa para
+CS-01,Auditoria de Conteúdo,Estratégia de Conteúdo,"Dá nota a cada post antigo e mostra o que manter, corrigir e parar.","No início, ou quando os posts parecem aleatórios.","CS-04, AT-04"
+CS-02,Mapa de Público,Estratégia de Conteúdo,"Descreve para quem é o conteúdo, o que essas pessoas querem e onde passam o tempo.","Antes de qualquer plano, ou quando os resultados caem.","CS-04, CS-11"
+CS-03,Missão de Conteúdo,Estratégia de Conteúdo,Escreve uma frase sobre quem o conteúdo atende e o que muda para essas pessoas.,Quando o time não sabe dizer por que posta.,"CS-04, ED-14"
+CS-04,Pilares de Conteúdo,Estratégia de Conteúdo,Escolhe os três a cinco temas pelos quais a marca será conhecida.,"Ao começar a produzir conteúdo, quando os posts parecem aleatórios ou a cada trimestre.","ED-01, SV-01, ED-06"
+CS-05,Estratégia de Canais,Estratégia de Conteúdo,Escolhe as plataformas em que postar e a função de cada uma.,Quando a atenção está dividida entre plataformas demais.,"ED-02, DR-07"
+CS-06,Raio-X do Conteúdo dos Concorrentes,Estratégia de Conteúdo,Destrincha os formatos e temas de três concorrentes nomeados.,Antes de um novo trimestre ou de uma nova plataforma.,"CS-04, SV-10"
+CS-07,Checagem de Fit Conteúdo-Mercado,Estratégia de Conteúdo,"Testa se o conteúdo atrai as pessoas certas, e não só visualizações.",Quando as visualizações sobem mas as vendas ou os cadastros não.,"CS-04, AT-05"
+CS-08,Plano Trimestral de Conteúdo,Estratégia de Conteúdo,Transforma pilares e metas em um plano de 13 semanas.,No início de cada trimestre.,"ED-01, CS-09"
+CS-09,OKRs de Conteúdo,Estratégia de Conteúdo,Define três objetivos de conteúdo com resultados-chave mensuráveis.,No início de cada trimestre.,"AT-01, AT-06"
+CS-10,Orçamento de Conteúdo,Estratégia de Conteúdo,"Divide tempo e dinheiro entre formatos, creators e ferramentas.",Ao planejar gastos ou contratações.,"CU-08, AT-12"
+CS-11,Universo de Temas,Estratégia de Conteúdo,Lista todos os temas que interessam à audiência dentro de cada pilar.,Depois de definidos os pilares.,"ED-04, CS-12"
+CS-12,Mapa de Demanda de Busca,Estratégia de Conteúdo,Encontra as perguntas que as pessoas digitam na busca e na busca das redes sociais.,Antes de conteúdo longo ou vídeo guiado por busca.,"WR-02, SV-03"
+CS-13,Mapa do Funil de Conteúdo,Estratégia de Conteúdo,"Posiciona cada formato no primeiro contato, na consideração ou na decisão.",Quando o conteúdo traz visualizações mas nenhuma ação.,"ED-07, WR-05"
+CS-14,Estratégia de Distribuição,Estratégia de Conteúdo,Define como cada peça será vista depois de publicada.,Quando bons posts têm pouco alcance.,"DR-01, DR-07"
+CS-15,Revisão da Estratégia,Estratégia de Conteúdo,"Revisa o trimestre e diz o que manter, mudar e parar.",No fim de cada trimestre.,"CS-08, AT-15"
+ED-01,Calendário Editorial,Editorial e Planejamento,"Monta um calendário mensal a partir de pilares, datas e formatos.",No início de cada mês.,"ED-02, ED-03"
+ED-02,Plano Semanal de Conteúdo,Editorial e Planejamento,Transforma o calendário nos posts e tarefas desta semana.,Toda segunda-feira.,"SV-01, ED-03"
+ED-03,Briefing de Conteúdo,Editorial e Planejamento,"Escreve um briefing a partir do qual redator, editor ou creator conseguem trabalhar.",Antes de produzir qualquer peça.,"SV-03, WR-01, CU-05"
+ED-04,Gerador de Ideias,Editorial e Planejamento,Gera 30 ideias de post entre pilares e formatos.,Quando o banco de ideias está acabando.,"ED-05, ED-11"
+ED-05,Nota para Ideias,Editorial e Planejamento,"Dá nota às ideias por aderência à audiência, facilidade e ligação com o produto.",Antes de as ideias entrarem no calendário.,"ED-01, ED-11"
+ED-06,Planejador de Séries,Editorial e Planejamento,Planeja uma série recorrente com um formato e uma promessa clara.,Quando uma ideia de post funciona e pode se repetir.,"SV-03, ED-01"
+ED-07,Planejador de Campanhas,Editorial e Planejamento,Planeja uma ofensiva de conteúdo de várias semanas em torno de um objetivo.,"Antes de um lançamento, uma oferta ou uma data sazonal.","ED-08, DR-07"
+ED-08,Plano de Conteúdo de Lançamento,Editorial e Planejamento,Planeja o conteúdo das quatro semanas em torno de um lançamento.,Seis semanas antes de um lançamento.,"SV-03, CU-05"
+ED-09,Calendário Sazonal,Editorial e Planejamento,"Mapeia o ano de estações, feriados e momentos da audiência.",Uma vez por ano e a cada trimestre.,"ED-01, ED-07"
+ED-10,Checagem de Newsjacking,Editorial e Planejamento,Decide se vale postar sobre um fato do noticiário e como.,Quando surge uma notícia ou tendência.,"SV-09, BV-09"
+ED-11,Backlog de Conteúdo,Editorial e Planejamento,Mantém uma lista priorizada de ideias aprovadas prontas para produzir.,Toda semana.,"ED-02, ED-03"
+ED-12,Semanas Temáticas,Editorial e Planejamento,Planeja semanas construídas em torno de um tema em vários formatos.,Quando o calendário não tem foco.,"ED-01, DR-01"
+ED-13,Fluxo de Aprovação,Editorial e Planejamento,Define quem revisa o quê e até quando antes de postar.,Quando os posts atrasam ou saem sem revisão.,"ED-14, BV-10"
+ED-14,Padrões Editoriais,Editorial e Planejamento,Escreve o padrão de qualidade que toda peça precisa atingir.,Quando a qualidade varia entre as pessoas do time.,"ED-15, BV-03"
+ED-15,Guia de Estilo,Editorial e Planejamento,"Define regras de ortografia, formatação, nomes e números.",Quando o texto fica diferente de um canal para outro.,"BV-03, WR-14"
+SV-01,Banco de Hooks,Vídeo Curto,Escreve 20 frases de abertura para um pilar ou tema.,Antes de roteirizar qualquer vídeo curto.,"SV-02, SV-03"
+SV-02,Briefing do Primeiro Frame,Vídeo Curto,Descreve o que o espectador vê no primeiro segundo.,Quando as visualizações caem nos primeiros segundos.,"SV-04, SV-06"
+SV-03,Roteirista de Vídeo Curto,Vídeo Curto,Escreve um roteiro de 20 a 45 segundos a partir de um hook.,Depois de escolhido o hook.,"SV-04, SV-06, CU-06"
+SV-04,Lista de Planos,Vídeo Curto,Transforma um roteiro em uma lista de planos para filmar.,Antes de filmar.,"SV-05, SV-07"
+SV-05,Lista de B-Roll,Vídeo Curto,Lista as imagens de apoio que reforçam o roteiro.,Antes de filmar ou quando faltam imagens na edição.,SV-07
+SV-06,Texto na Tela,Vídeo Curto,"Escreve, linha a linha, as palavras que aparecem na tela.",Depois que o roteiro está final.,SV-07
+SV-07,Notas de Edição,Vídeo Curto,Escreve notas que um editor consegue seguir sem precisar de uma call.,Antes de passar o material bruto para um editor.,SV-15
+SV-08,Redator de Legendas de Vídeo,Vídeo Curto,Escreve a legenda que vai embaixo do vídeo.,Antes de postar.,DR-06
+SV-09,Checagem de Aderência a Tendências,Vídeo Curto,Decide se uma tendência combina com a marca e como usá-la.,Quando uma tendência parece tentadora.,"SV-03, BV-09"
+SV-10,Biblioteca de Formatos,Vídeo Curto,Mantém uma lista de formatos de vídeo repetíveis com regras para cada um.,Todo mês.,"SV-03, AT-04"
+SV-11,Plano de TikTok,Vídeo Curto,Planeja um mês de posts no TikTok por pilar e formato.,Todo mês.,SV-03
+SV-12,Plano de Reels,Vídeo Curto,Planeja um mês de Reels no Instagram por pilar e formato.,Todo mês.,SV-03
+SV-13,Plano de Shorts,Vídeo Curto,Planeja um mês de Shorts no YouTube por pilar e formato.,Todo mês.,SV-03
+SV-14,Ideias de Loop,Vídeo Curto,Desenha finais que levam de volta ao início do vídeo.,Quando o tempo de exibição cai antes do fim.,"SV-03, AT-03"
+SV-15,Revisão de Vídeo,Vídeo Curto,Revisa um rascunho de vídeo antes de ele ir ao ar.,Antes de cada post.,AT-02
+WR-01,Redator de Posts de Blog,Redação e Textos Longos,Escreve um post de blog completo a partir de um briefing.,Quando um tema pede profundidade.,"WR-14, WR-15"
+WR-02,Briefing de Artigo de SEO,Redação e Textos Longos,Escreve um briefing guiado por busca com as perguntas a responder.,Antes de qualquer artigo de busca.,WR-01
+WR-03,Redator de Newsletter,Redação e Textos Longos,Escreve uma edição de newsletter na voz da marca.,Toda semana ou todo mês.,"WR-12, DR-11"
+WR-04,Redator de Sequência de E-mails,Redação e Textos Longos,Escreve uma sequência curta de e-mails para um objetivo.,"Para onboarding, lançamentos ou reativação.",WR-12
+WR-05,Copy de Landing Page,Redação e Textos Longos,Escreve o texto de uma landing page.,Antes de uma campanha ou lançamento.,BV-10
+WR-06,Modelo de História de Cliente,Redação e Textos Longos,Monta um modelo para histórias reais de clientes que você coleta.,Quando clientes compartilham resultados.,"SO-03, BV-11"
+WR-07,Redator de Guias,Redação e Textos Longos,Escreve um guia passo a passo sobre uma tarefa.,Quando os clientes fazem sempre a mesma pergunta de como fazer.,DR-05
+WR-08,Redator de Listas,Redação e Textos Longos,Escreve um artigo em lista numerada.,Para temas simples de busca ou de redes sociais.,DR-05
+WR-09,Artigo de Opinião,Redação e Textos Longos,Escreve um texto de ponto de vista claro para o fundador.,Quando o fundador tem uma opinião forte.,SO-01
+WR-10,Copy de Página de Produto,Redação e Textos Longos,Escreve texto de produto ou no estilo de loja de aplicativos.,Quando uma página de produto precisa de textos novos.,BV-10
+WR-11,Página de FAQ,Redação e Textos Longos,Escreve respostas claras para as dúvidas mais comuns dos clientes.,Quando o suporte recebe perguntas repetidas.,CE-04
+WR-12,Variações de Título,Redação e Textos Longos,Escreve dez opções de título para uma peça.,Antes de publicar qualquer texto.,WR-13
+WR-13,Reescritor de Introdução,Redação e Textos Longos,Reescreve as primeiras linhas para o leitor continuar lendo.,Quando a abertura parece lenta.,WR-14
+WR-14,Editor de Linha,Redação e Textos Longos,Enxuga um rascunho linha a linha sem mudar o sentido.,Antes de qualquer peça ir ao ar.,WR-15
+WR-15,Checagem de Fatos,Redação e Textos Longos,Lista todas as afirmações de um rascunho e a prova de que cada uma precisa.,Antes de publicar.,BV-10
+SO-01,Posts do Fundador no LinkedIn,Social e Conteúdo do Fundador,Escreve posts de LinkedIn na voz do fundador.,Toda semana.,SO-15
+SO-02,Threads no X,Social e Conteúdo do Fundador,Escreve threads que defendem um ponto em etapas.,Quando uma ideia tem várias partes.,SO-15
+SO-03,Carrosséis no Instagram,Social e Conteúdo do Fundador,Escreve o texto do carrossel slide a slide.,Para salvamentos e temas de como fazer.,SO-04
+SO-04,Briefing de Design de Carrossel,Social e Conteúdo do Fundador,Passa o briefing de um carrossel para o designer.,Depois que o texto do carrossel é aprovado.,BV-06
+SO-05,Plano de Stories,Social e Conteúdo do Fundador,Planeja uma semana de Stories no Instagram.,Toda semana.,CE-03
+SO-06,Posts no Facebook,Social e Conteúdo do Fundador,Escreve posts para uma página ou grupo do Facebook.,"Toda semana, se o Facebook for um canal escolhido.",SO-15
+SO-07,Pins no Pinterest,Social e Conteúdo do Fundador,Planeja pins com títulos e descrições.,Se o Pinterest for um canal escolhido.,DR-09
+SO-08,Posts no Reddit,Social e Conteúdo do Fundador,Rascunha posts úteis que seguem as regras da comunidade.,Quando a audiência se reúne no Reddit.,CE-08
+SO-09,Guia de Voz do Fundador,Social e Conteúdo do Fundador,Registra como o fundador fala e escreve.,Antes de escrever como ghost writer do fundador.,"SO-01, SO-11"
+SO-10,Ideias de Bastidores,Social e Conteúdo do Fundador,Lista ideias honestas de posts de bastidores.,Quando o conteúdo parece produzido demais.,SV-03
+SO-11,Minerador de Histórias Pessoais,Social e Conteúdo do Fundador,Encontra histórias do fundador que valem um post.,Quando o fundador não tem o que postar.,SO-01
+SO-12,Ideias de Enquetes,Social e Conteúdo do Fundador,Escreve enquetes que puxam conversa.,Toda semana.,CE-03
+SO-13,Auditoria de Perfis e Bios,Social e Conteúdo do Fundador,Revisa a clareza de todos os perfis e bios.,A cada trimestre ou depois de uma mudança de posicionamento.,BV-01
+SO-14,Calendário Social,Social e Conteúdo do Fundador,Monta o calendário de postagens das plataformas sociais.,Todo mês.,ED-02
+SO-15,Revisão de Post Social,Social e Conteúdo do Fundador,Revisa um post antes de ele ir ao ar.,Antes de cada post social.,AT-02
+CU-01,Plano do Programa de Creators,Creators e UGC,"Planeja quantos creators, o que eles produzem e como são pagos.",Antes de trabalhar com creators.,"CU-02, CU-05"
+CU-02,Localizador de Creators,Creators e UGC,Define o perfil de creator e onde buscar.,Ao começar ou ampliar o time de creators.,CU-03
+CU-03,Pontuador de Fit,Creators e UGC,Dá nota a um creator em relação ao perfil da marca.,Antes da abordagem.,CU-04
+CU-04,DMs de Abordagem,Creators e UGC,Escreve as primeiras mensagens para creators.,Depois que o creator passa na nota de aderência.,CU-05
+CU-05,Briefing de Creator,Creators e UGC,Escreve um briefing a partir do qual o creator consegue filmar.,Antes de qualquer creator filmar.,"CU-06, CU-07"
+CU-06,Roteirista de UGC,Creators e UGC,Escreve roteiros livres que soam como um usuário de verdade.,Com cada briefing de creator.,CU-07
+CU-07,Lista de Planos de UGC,Creators e UGC,Lista os planos que o creator deve captar.,Com cada briefing de creator.,CU-12
+CU-08,Verificador de Cachê,Creators e UGC,Confere um valor cotado em relação ao escopo e ao orçamento.,Quando um creator envia o valor.,CU-09
+CU-09,Direitos de Uso,Creators e UGC,Lista os direitos a combinar antes de usar o conteúdo.,Antes de fechar com qualquer creator.,CU-10
+CU-10,Briefing de Whitelisting,Creators e UGC,Prepara as notas para rodar anúncios pela conta do creator.,Quando o time de mídia paga quer rodar conteúdo de creator.,CU-15
+CU-11,Onboarding de Creators,Creators e UGC,Escreve o kit de boas-vindas para novos creators.,Quando um creator fecha com a marca.,CU-05
+CU-12,Revisão de Conteúdo de Creator,Creators e UGC,Revisa os vídeos do creator em relação ao briefing.,Quando os rascunhos chegam.,CU-13
+CU-13,Scorecard de Creators,Creators e UGC,Dá nota a cada creator ao fim de cada mês.,Todo mês.,CU-14
+CU-14,Programa de Embaixadores,Creators e UGC,Planeja um programa de longo prazo para os melhores creators.,Quando os creators têm bom desempenho ao longo de meses.,CU-01
+CU-15,Repasse de Orgânico para Pago,Creators e UGC,Prepara os vencedores orgânicos para o time de mídia paga.,Quando um vídeo orgânico supera a sua mediana.,AT-09
+BV-01,Guia de Tom de Voz,Marca e Visual,"Define como a marca soa, com exemplos.",Antes de escalar o conteúdo.,BV-03
+BV-02,Casa de Mensagens,Marca e Visual,Define a mensagem central e as provas que a sustentam.,Antes de campanhas.,WR-05
+BV-03,Verificador de Tom,Marca e Visual,Confere um rascunho em relação ao guia de voz.,Antes de qualquer peça ir ao ar.,WR-14
+BV-04,Briefing de Direção Visual,Marca e Visual,"Define o visual de fotos, vídeos e peças gráficas.",Antes de uma gravação ou de um sprint de design.,BV-06
+BV-05,Briefing de Thumbnail,Marca e Visual,Passa o briefing de uma thumbnail ou imagem de capa.,Antes de postar vídeo longo ou carrosséis.,BV-06
+BV-06,Briefing de Pedido de Design,Marca e Visual,Escreve um pedido claro para o designer.,Para qualquer tarefa de design.,BV-14
+BV-07,Plano de Biblioteca de Templates,Marca e Visual,Planeja templates reutilizáveis para posts recorrentes.,Quando o design demora demais.,BV-06
+BV-08,Briefing de Ensaio Fotográfico,Marca e Visual,Planeja um ensaio fotográfico com lista de fotos.,Antes de um ensaio.,SV-04
+BV-09,Limites da Marca,Marca e Visual,"Lista os temas, palavras e imagens que a marca evita.","Antes de tendências, notícias ou trabalho com creators.","SV-09, ED-10"
+BV-10,Verificador de Alegações,Marca e Visual,Encontra afirmações que precisam de prova ou de revisão jurídica.,"Antes de qualquer anúncio, página ou post com uma afirmação.",WR-15
+BV-11,Banco de Provas,Marca e Visual,Guarda provas aprovadas com as respectivas fontes.,Contínuo.,BV-02
+BV-12,Verificação de Acessibilidade,Marca e Visual,"Confere legendas, contraste e texto alternativo.",Antes de postar.,SV-15
+BV-13,Briefing de Localização,Marca e Visual,Passa o briefing de conteúdo para outro idioma ou mercado.,Ao entrar em um novo mercado.,BV-03
+BV-14,Auditoria de Consistência da Marca,Marca e Visual,Revisa posts recentes quanto à consistência da marca.,A cada trimestre.,BV-01
+BV-15,Lista de Pode e Não Pode,Marca e Visual,Escreve uma lista de uma página com o que a marca faz e o que não faz.,Para novos integrantes do time e creators.,CU-11
+DR-01,Uma Peça em Todo Lugar,Distribuição e Reaproveitamento,Transforma uma peça principal em uma semana de posts.,Depois de cada peça principal.,"DR-06, DR-07"
+DR-02,Caçador de Cortes,Distribuição e Reaproveitamento,Encontra os melhores momentos de um vídeo longo ou palestra.,Depois de qualquer gravação longa.,DR-03
+DR-03,Do Vídeo Longo aos Shorts,Distribuição e Reaproveitamento,Transforma vídeo longo em clipes curtos com hooks.,Depois de qualquer vídeo longo.,SV-07
+DR-04,Podcast em Cortes,Distribuição e Reaproveitamento,Transforma um episódio de podcast em clipes e posts.,Depois de cada episódio.,DR-06
+DR-05,Blog em Carrossel,Distribuição e Reaproveitamento,Transforma um artigo em um carrossel.,Depois de cada artigo.,SO-04
+DR-06,Adaptador de Legendas,Distribuição e Reaproveitamento,Reescreve uma legenda para cada plataforma.,Antes de postar em várias plataformas.,DR-08
+DR-07,Plano de Publicação Cruzada,Distribuição e Reaproveitamento,Planeja quando e onde cada peça é repostada.,Toda semana.,DR-08
+DR-08,Checklist de Publicação,Distribuição e Reaproveitamento,Confere se o post está pronto antes de ir ao ar.,Antes de cada post.,AT-02
+DR-09,Conjuntos de Hashtags e Palavras-chave,Distribuição e Reaproveitamento,Monta conjuntos de palavras-chave e hashtags por pilar.,Todo mês.,DR-06
+DR-10,Kit de Advocacy de Colaboradores,Distribuição e Reaproveitamento,Entrega ao time posts para compartilhar com as próprias palavras.,Para lançamentos e peças grandes.,DR-07
+DR-11,Plano de Troca de Newsletters,Distribuição e Reaproveitamento,Planeja trocas com newsletters de tamanho parecido.,A cada trimestre.,DR-12
+DR-12,Distribuição com Parceiros,Distribuição e Reaproveitamento,Planeja conteúdo compartilhado com marcas parceiras.,Quando parceiros dividem a sua audiência.,DR-07
+DR-13,Seletor de Impulsionamento Pago,Distribuição e Reaproveitamento,Escolhe quais posts orgânicos impulsionar com mídia paga.,Toda semana.,"CU-15, AT-10"
+DR-14,Reciclador de Evergreen,Distribuição e Reaproveitamento,Encontra posts antigos que valem rodar de novo com uma atualização.,Todo mês.,DR-15
+DR-15,Calendário de Reaproveitamento,Distribuição e Reaproveitamento,Agenda as peças reaproveitadas ao longo do mês.,Toda semana.,ED-02
+CE-01,Banco de Respostas a Comentários,Comunidade e Engajamento,Escreve respostas para os tipos mais comuns de comentário.,Antes de uma semana cheia de posts.,CE-05
+CE-02,Ideias de Vídeo-Resposta,Comunidade e Engajamento,Transforma comentários em vídeos de resposta.,Toda semana.,SV-03
+CE-03,Provocações para a Comunidade,Comunidade e Engajamento,Escreve perguntas que convidam à resposta.,Toda semana.,CE-15
+CE-04,Ideias de Conteúdo a Partir de FAQ,Comunidade e Engajamento,Transforma perguntas frequentes em conteúdo.,Todo mês.,WR-11
+CE-05,Respostas a Comentários Negativos,Comunidade e Engajamento,Rascunha respostas calmas a críticas.,Quando aparecem comentários negativos.,CE-13
+CE-06,Respostas a DMs,Comunidade e Engajamento,Rascunha respostas para as mensagens diretas mais comuns.,Toda semana.,CE-01
+CE-07,Programa de Superfãs,Comunidade e Engajamento,Planeja como premiar e destacar os melhores fãs.,Quando surgem fãs frequentes.,CE-09
+CE-08,Escuta Social,Comunidade e Engajamento,Agrupa o que as pessoas dizem sobre a marca e o tema.,Toda semana.,CE-15
+CE-09,Repostagem de Conteúdo de Clientes,Comunidade e Engajamento,Define regras para repostar posts de clientes.,Quando clientes marcam a marca.,DR-07
+CE-10,Plano de Live,Comunidade e Engajamento,Planeja uma sessão de vídeo ao vivo.,Todo mês ou em lançamentos.,CE-11
+CE-11,Plano de AMA,Comunidade e Engajamento,Planeja uma sessão de perguntas e respostas abertas (AMA).,Para lançamentos ou marcos.,CE-02
+CE-12,Diretrizes da Comunidade,Comunidade e Engajamento,Escreve regras para comentários e grupos.,Antes de abrir uma comunidade.,CE-13
+CE-13,Plano de Resposta a Crises,Comunidade e Engajamento,Planeja as respostas para quando algo dá errado em público.,"Antes de qualquer crise e, depois, no dia.",BV-09
+CE-14,Respostas a Avaliações,Comunidade e Engajamento,Rascunha respostas a avaliações do aplicativo ou do produto.,Toda semana.,CE-15
+CE-15,Relatório da Comunidade,Comunidade e Engajamento,Resume a saúde da comunidade a cada mês.,Todo mês.,AT-07
+AT-01,Especificação de KPIs de Conteúdo,Analytics e Time,Define cada métrica e como ela é lida.,Antes de reportar.,AT-06
+AT-02,Análise de Desempenho de Post,Analytics e Time,Avalia um post em relação à sua mediana.,Depois que cada post completa 48 horas no ar.,AT-04
+AT-03,Notas do Gráfico de Retenção,Analytics e Time,Lê em que ponto os espectadores abandonam o vídeo.,Para todo vídeo do qual vale aprender.,"SV-02, SV-14"
+AT-04,Localizador de Formatos Vencedores,Analytics e Time,Encontra quais formatos e pilares superam a mediana.,Toda semana.,"ED-02, SV-10"
+AT-05,Notas de Atribuição de Conteúdo,Analytics e Time,Anota quais conteúdos levaram a cadastros ou vendas.,Todo mês.,AT-10
+AT-06,Relatório Semanal de Conteúdo,Analytics e Time,Resume a semana em uma página.,Toda segunda-feira.,"AT-04, ED-02"
+AT-07,Revisão Mensal de Conteúdo,Analytics e Time,Revisa o mês em relação às metas.,Todo mês.,CS-15
+AT-08,Registro de Testes,Analytics e Time,Mantém um registro de todos os testes de conteúdo.,Contínuo.,AT-09
+AT-09,Planejador de Experimentos,Analytics e Time,Desenha um teste de conteúdo limpo.,Antes de mudar um formato ou hábito.,AT-08
+AT-10,Checagem de ROI de Conteúdo,Analytics e Time,Compara o custo do conteúdo com os resultados que ele mostra.,A cada trimestre.,CS-10
+AT-11,Briefing para Freelancer,Analytics e Time,"Passa o briefing para um redator, editor ou designer freelancer.",Ao contratar ajuda.,AT-14
+AT-12,Briefing para Agência,Analytics e Time,Passa o briefing de um trabalho de conteúdo para uma agência.,Antes de conversar com agências.,AT-14
+AT-13,Scorecard de Contratação de Conteúdo,Analytics e Time,Dá nota a candidatos para uma vaga de conteúdo.,Ao contratar.,AT-14
+AT-14,Fluxo de Trabalho da Equipe,Analytics e Time,"Mapeia quem faz o quê, da ideia ao post.",Quando o trabalho trava.,ED-13
+AT-15,Roadmap de Conteúdo,Analytics e Time,Define as prioridades de conteúdo do próximo trimestre.,No fim de cada trimestre.,CS-08

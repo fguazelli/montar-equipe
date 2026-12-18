@@ -1,0 +1,698 @@
+{
+  "_sobre": "Mapa de funções: para cada necessidade comum de um projeto, o item canônico e as alternativas, com o quando de cada uma. Usado pela skill montar-equipe (consultar.py funcoes) antes da busca livre. Editado à mão; nomes conferidos por scripts/gerar-catalogo.py. 'aprovado: false' marca escolha ainda não revisada pelo dono do repositório.",
+  "versao": "2026-12-16",
+  "funcoes": [
+    {
+      "id": "planejamento",
+      "grupo": "engenharia",
+      "funcao": "Planejar uma funcionalidade ou refatoração antes de programar",
+      "canonico": ["planner", "plan"],
+      "alternativas": [
+        {"item": "spec-driven-workflow", "quando": "a funcionalidade precisa de especificação e critérios de aceite escritos antes do código"},
+        {"item": "specialized-master-plan-architect", "quando": "plano longo em markdown, com crítica de riscos, sem executar código"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "arquitetura-software",
+      "grupo": "engenharia",
+      "funcao": "Decidir arquitetura, desenho de sistema e trade-offs técnicos",
+      "canonico": ["architect"],
+      "alternativas": [
+        {"item": "code-architect", "quando": "desenhar uma funcionalidade dentro de um código existente, seguindo os padrões dele"},
+        {"item": "engineering-software-architect", "quando": "DDD e decisões de arquitetura em nível de sistema, sem código pronto"},
+        {"item": "engineering-backend-architect", "quando": "foco em back-end, banco e infraestrutura de serviços"},
+        {"item": "architecture-decision-records", "quando": "registrar decisões em ADRs"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "revisao-codigo",
+      "grupo": "engenharia",
+      "funcao": "Revisar código (qualidade, bugs, manutenção)",
+      "canonico": ["code-reviewer", "code-review"],
+      "alternativas": [
+        {"item": "engineering-code-reviewer", "quando": "não usar junto com code-reviewer; só se o projeto não usar o ECC"},
+        {"item": "silent-failure-hunter", "quando": "caçar erros engolidos e fallbacks silenciosos"},
+        {"item": "pr-test-analyzer", "quando": "avaliar a cobertura de testes de um PR"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "stack-linguagem",
+      "grupo": "engenharia",
+      "funcao": "Revisor, resolvedor de build, padrões, testes e regras da linguagem do projeto",
+      "canonico": ["rules/common"],
+      "variantes": {
+        "python": ["python-reviewer", "python-patterns", "python-testing", "rules/python"],
+        "django": ["django-reviewer", "django-patterns", "django-tdd", "rules/python"],
+        "fastapi": ["fastapi-reviewer", "fastapi-patterns", "python-testing", "rules/python"],
+        "typescript": ["typescript-reviewer", "typescript-patterns", "rules/typescript"],
+        "react": ["react-reviewer", "react-patterns", "react-testing", "rules/react", "rules/typescript"],
+        "nextjs": ["react-reviewer", "nextjs-turbopack", "react-patterns", "rules/react", "rules/typescript"],
+        "vue": ["vue-reviewer", "vue-patterns", "rules/vue", "rules/typescript"],
+        "angular": ["typescript-reviewer", "angular-developer", "rules/angular", "rules/typescript"],
+        "java-spring": ["java-reviewer", "java-build-resolver", "springboot-patterns", "springboot-tdd", "rules/java"],
+        "kotlin": ["kotlin-reviewer", "kotlin-build-resolver", "kotlin-patterns", "kotlin-testing", "rules/kotlin"],
+        "go": ["go-reviewer", "go-build-resolver", "golang-patterns", "golang-testing", "rules/golang"],
+        "rust": ["rust-reviewer", "rust-build-resolver", "rust-patterns", "rust-testing", "rules/rust"],
+        "csharp": ["csharp-reviewer", "dotnet-patterns", "csharp-testing", "rules/csharp"],
+        "cpp": ["cpp-reviewer", "cpp-build-resolver", "cpp-coding-standards", "cpp-testing", "rules/cpp"],
+        "swift": ["swift-reviewer", "swift-build-resolver", "swiftui-patterns", "rules/swift"],
+        "flutter": ["flutter-reviewer", "dart-build-resolver", "dart-flutter-patterns", "rules/dart"],
+        "php-laravel": ["php-reviewer", "laravel-patterns", "laravel-tdd", "rules/php"],
+        "ruby-rails": ["ruby-reviewer", "rails-patterns", "rules/ruby"]
+      },
+      "alternativas": [
+        {"item": "build-error-resolver", "quando": "erro de build em linguagem sem resolvedor próprio"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "seguranca-codigo",
+      "grupo": "engenharia",
+      "funcao": "Revisar segurança do código (entradas, autenticação, segredos, endpoints)",
+      "canonico": ["security-reviewer"],
+      "alternativas": [
+        {"item": "security-review", "quando": "checklist na conversa principal, sem subagente"},
+        {"item": "security-ai-generated-code-auditor", "quando": "app feito com muito código gerado por IA (RLS, segredos, prompt injection)"},
+        {"item": "security-appsec-engineer", "quando": "montar um programa de AppSec (SAST/DAST no pipeline), não revisar um diff"},
+        {"item": "web-perimeter-owasp-2025-audit", "quando": "auditoria OWASP de um site publicado"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "arquitetura-seguranca",
+      "grupo": "engenharia",
+      "funcao": "Modelagem de ameaças e desenho de segurança do sistema",
+      "canonico": ["security-architect"],
+      "alternativas": [
+        {"item": "security-cloud-security-architect", "quando": "foco em AWS, Azure ou GCP"},
+        {"item": "security-compliance-auditor", "quando": "preparação para SOC 2, ISO 27001, PCI"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "testes",
+      "grupo": "engenharia",
+      "funcao": "Escrever testes e trabalhar com TDD",
+      "canonico": ["tdd-guide", "tdd-workflow"],
+      "alternativas": [
+        {"item": "e2e-runner", "quando": "testes ponta a ponta mantidos por um subagente"},
+        {"item": "e2e-testing", "quando": "padrões de Playwright na conversa principal"},
+        {"item": "webapp-testing", "quando": "verificar uma aplicação web local no navegador, sem suíte de testes"},
+        {"item": "testing-test-automation-engineer", "quando": "não usar junto com e2e-runner; só se o projeto não usar o ECC"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "validacao-entrega",
+      "grupo": "engenharia",
+      "funcao": "Conferir com evidência se algo está pronto antes de entregar",
+      "canonico": ["testing-reality-checker"],
+      "alternativas": [
+        {"item": "testing-evidence-collector", "quando": "QA com capturas de tela e relato reprodutível"},
+        {"item": "verification-loop", "quando": "laço de verificação na conversa principal"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "refatoracao",
+      "grupo": "engenharia",
+      "funcao": "Limpar e simplificar código sem mudar comportamento",
+      "canonico": ["refactor-cleaner"],
+      "alternativas": [
+        {"item": "code-simplifier", "quando": "simplificar o código alterado recentemente"},
+        {"item": "engineering-minimal-change-engineer", "quando": "garantir diffs mínimos em correções"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "entender-codigo",
+      "grupo": "engenharia",
+      "funcao": "Entender um código desconhecido ou legado",
+      "canonico": ["codebase-onboarding"],
+      "alternativas": [
+        {"item": "code-explorer", "quando": "rastrear uma funcionalidade específica por um subagente"},
+        {"item": "specialized-codebase-archaeologist", "quando": "código mexido por várias ferramentas de IA, com divergências entre documentação e código"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "documentacao-tecnica",
+      "grupo": "engenharia",
+      "funcao": "Escrever ou atualizar README, guias e referência de API",
+      "canonico": ["engineering-technical-writer"],
+      "alternativas": [
+        {"item": "doc-updater", "quando": "manter documentação e codemaps em dia com o código"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "docs-bibliotecas",
+      "grupo": "engenharia",
+      "funcao": "Consultar documentação atual de bibliotecas e frameworks",
+      "canonico": ["documentation-lookup"],
+      "alternativas": [
+        {"item": "docs-lookup", "quando": "mesma função como subagente; não instalar os dois"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "banco-de-dados",
+      "grupo": "engenharia",
+      "funcao": "Modelar, consultar e migrar banco de dados",
+      "canonico": ["database-reviewer", "database-migrations"],
+      "variantes": {
+        "postgres": ["postgres-patterns"],
+        "mysql": ["mysql-patterns"],
+        "redis": ["redis-patterns"],
+        "prisma": ["prisma-patterns"],
+        "clickhouse": ["clickhouse-io"]
+      },
+      "alternativas": [
+        {"item": "engineering-database-optimizer", "quando": "não usar junto com database-reviewer; só se o projeto não usar o ECC"},
+        {"item": "engineering-database-reliability-engineer", "quando": "replicação, failover, backup e migrações sem parada"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "infra-deploy",
+      "grupo": "engenharia",
+      "funcao": "CI/CD, contêineres e deploy",
+      "canonico": ["deployment-patterns"],
+      "variantes": {
+        "docker": ["docker-patterns"],
+        "kubernetes": ["kubernetes-patterns"],
+        "terraform": ["terraform-patterns"]
+      },
+      "alternativas": [
+        {"item": "engineering-devops-automator", "quando": "automação de infraestrutura conduzida por um subagente"},
+        {"item": "engineering-sre", "quando": "SLOs, observabilidade e confiabilidade em produção"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "frontend",
+      "grupo": "engenharia",
+      "funcao": "Construir interfaces web com bom acabamento visual",
+      "canonico": ["frontend-design"],
+      "alternativas": [
+        {"item": "engineering-frontend-developer", "quando": "implementação de front-end por um subagente"},
+        {"item": "frontend-patterns", "quando": "padrões de estado e componentes, sem foco visual"},
+        {"item": "design-ui-finish-gate-reviewer", "quando": "revisar se a interface está genérica antes de entregar"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "acessibilidade",
+      "grupo": "engenharia",
+      "funcao": "Auditar e corrigir acessibilidade (WCAG)",
+      "canonico": ["testing-accessibility-auditor"],
+      "alternativas": [
+        {"item": "accessibility", "quando": "aplicar WCAG na conversa principal enquanto programa"},
+        {"item": "engineering-section-508-specialist", "quando": "órgão público dos EUA (Section 508)"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "api",
+      "grupo": "engenharia",
+      "funcao": "Desenhar APIs REST/gRPC",
+      "canonico": ["api-design"],
+      "alternativas": [
+        {"item": "engineering-api-platform-engineer", "quando": "API pública ou de parceiros com versionamento, SDKs e portal"},
+        {"item": "testing-api-tester", "quando": "testar uma API já existente"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "performance",
+      "grupo": "engenharia",
+      "funcao": "Medir e melhorar desempenho",
+      "canonico": ["performance-optimizer"],
+      "alternativas": [
+        {"item": "testing-performance-benchmarker", "quando": "testes de carga e benchmarks formais"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "git",
+      "grupo": "engenharia",
+      "funcao": "Branches, commits e fluxo de PR",
+      "canonico": ["git-workflow"],
+      "alternativas": [
+        {"item": "commit-reviewer", "quando": "revisar o diff e redigir a mensagem de commit"},
+        {"item": "project-management-jira-workflow-steward", "quando": "commits e PRs ligados a tickets do Jira"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "mcp",
+      "grupo": "engenharia",
+      "funcao": "Criar um servidor MCP",
+      "canonico": ["mcp-builder"],
+      "alternativas": [
+        {"item": "mcp-server-patterns", "quando": "padrões de implementação de um servidor já começado"},
+        {"item": "specialized-mcp-builder", "quando": "mesma função como subagente; não instalar com mcp-builder"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "prompts",
+      "grupo": "ia",
+      "funcao": "Escrever, melhorar e avaliar prompts",
+      "canonico": ["senior-prompt-engineer"],
+      "alternativas": [
+        {"item": "engineering-prompt-engineer", "quando": "otimização de prompts por um subagente"},
+        {"item": "prompt-optimizer", "quando": "reescrever um pedido ao próprio Claude Code"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "multiagente",
+      "grupo": "ia",
+      "funcao": "Desenhar sistemas com vários agentes",
+      "canonico": ["agent-designer"],
+      "alternativas": [
+        {"item": "engineering-multi-agent-systems-architect", "quando": "governança, observabilidade e recuperação de falhas em produção"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "rag",
+      "grupo": "ia",
+      "funcao": "Construir ou revisar um pipeline de RAG",
+      "canonico": ["engineering-rag-pipeline-engineer"],
+      "alternativas": [
+        {"item": "rag-pipeline-reviewer", "quando": "revisar um pipeline existente"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "avaliacao-llm",
+      "grupo": "ia",
+      "funcao": "Criar avaliações (evals) para LLMs e agentes",
+      "canonico": ["eval-harness"],
+      "alternativas": [
+        {"item": "agent-eval", "quando": "comparar agentes de programação entre si"},
+        {"item": "agent-evaluator", "quando": "dar nota à saída de uma tarefa"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "seguranca-ia",
+      "grupo": "ia",
+      "funcao": "Segurança de sistemas de IA (prompt injection, MITRE ATLAS)",
+      "canonico": ["ai-security"],
+      "alternativas": [
+        {"item": "agent-security-hardening", "quando": "endurecer a configuração de um agente específico"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "api-claude",
+      "grupo": "ia",
+      "funcao": "Programar com a API do Claude ou o Agent SDK",
+      "canonico": ["claude-api"],
+      "alternativas": [],
+      "aprovado": false
+    },
+    {
+      "id": "criar-skills",
+      "grupo": "ia",
+      "funcao": "Criar ou melhorar skills",
+      "canonico": ["skill-creator"],
+      "alternativas": [
+        {"item": "skill-retro", "quando": "avaliar skills pelo histórico de sessões"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "documentos-office",
+      "grupo": "documentos",
+      "funcao": "Criar ou editar Word, Excel, PowerPoint e PDF",
+      "canonico": [],
+      "variantes": {
+        "word": ["docx"],
+        "excel": ["xlsx"],
+        "powerpoint": ["pptx"],
+        "pdf": ["pdf"]
+      },
+      "alternativas": [
+        {"item": "doc-coauthoring", "quando": "escrever um documento longo em conjunto com o usuário"},
+        {"item": "specialized-document-generator", "quando": "não usar junto com as skills da Anthropic"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "prd",
+      "grupo": "produto",
+      "funcao": "Decidir o que construir: PRD, priorização RICE, plano de lançamento",
+      "canonico": ["product-manager-toolkit"],
+      "alternativas": [
+        {"item": "product-manager", "quando": "ciclo de produto completo conduzido por um subagente"},
+        {"item": "plan-prd", "quando": "comando para gerar um PRD a partir de um pedido"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "backlog",
+      "grupo": "produto",
+      "funcao": "Histórias de usuário, critérios de aceite e sprint",
+      "canonico": ["agile-product-owner"],
+      "alternativas": [
+        {"item": "product-sprint-prioritizer", "quando": "priorizar a sprint com frameworks de valor e capacidade"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "pesquisa-usuarios",
+      "grupo": "produto",
+      "funcao": "Sintetizar entrevistas e feedback de usuários",
+      "canonico": ["interview-mapper"],
+      "alternativas": [
+        {"item": "product-feedback-synthesizer", "quando": "feedback vindo de vários canais (tickets, avaliações, pesquisas)"},
+        {"item": "design-ux-researcher", "quando": "planejar e conduzir testes de usabilidade"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "pesquisa-geral",
+      "grupo": "pesquisa",
+      "funcao": "Pesquisar um assunto com fontes citadas",
+      "canonico": ["research"],
+      "alternativas": [
+        {"item": "deep-research", "quando": "relatório longo com várias fontes da web (exige MCPs firecrawl e exa)"},
+        {"item": "research-synthesist", "quando": "revisão de literatura com peso de evidência"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "pesquisa-cientifica",
+      "grupo": "pesquisa",
+      "funcao": "Revisão de literatura científica e bases acadêmicas",
+      "canonico": ["research-synthesist"],
+      "alternativas": [
+        {"item": "scientific-thinking-literature-review", "quando": "método de revisão na conversa principal"},
+        {"item": "scientific-db-pubmed-database", "quando": "busca em PubMed"},
+        {"item": "scientific-db-openalex-database", "quando": "busca em OpenAlex"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "leitura-profunda",
+      "grupo": "pesquisa",
+      "funcao": "Ler a fundo um livro, relatório ou documento longo",
+      "canonico": ["deepread"],
+      "alternativas": [],
+      "aprovado": false
+    },
+    {
+      "id": "estatistica",
+      "grupo": "pesquisa",
+      "funcao": "Desenho de estudo, inferência e checagem de números",
+      "canonico": ["academic-statistician"],
+      "alternativas": [],
+      "aprovado": false
+    },
+    {
+      "id": "analise-dados",
+      "grupo": "dados",
+      "funcao": "Analisar dados fornecidos e gerar indicadores e relatórios",
+      "canonico": ["support-analytics-reporter"],
+      "alternativas": [
+        {"item": "engineering-data-visualization-engineer", "quando": "escolher e construir gráficos"},
+        {"item": "dashboard-builder", "quando": "painel de monitoramento técnico (Grafana)"},
+        {"item": "engineering-data-engineer", "quando": "pipelines e infraestrutura de dados"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "estrategia-negocio",
+      "grupo": "gestao",
+      "funcao": "Estratégia, análise competitiva de mercado e modelo de negócio",
+      "canonico": ["business-strategist"],
+      "alternativas": [
+        {"item": "coo-advisor", "quando": "decisões de operação e execução da estratégia"},
+        {"item": "competitive-intel", "quando": "inteligência competitiva contínua sobre concorrentes"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "gestao-projetos",
+      "grupo": "gestao",
+      "funcao": "Plano, status, riscos e relatório de programas e projetos",
+      "canonico": ["senior-pm"],
+      "alternativas": [
+        {"item": "project-manager-senior", "quando": "quebrar uma especificação em tarefas"},
+        {"item": "project-management-project-shepherd", "quando": "coordenar várias equipes e partes interessadas"},
+        {"item": "transformation-portfolio-manager", "quando": "portfólio de iniciativas de transformação"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "processos",
+      "grupo": "gestao",
+      "funcao": "Mapear processos e escrever SOPs e runbooks",
+      "canonico": ["process-mapper", "sop-runbook-ops"],
+      "alternativas": [
+        {"item": "operations-manager", "quando": "Lean, Six Sigma e capacidade operacional"},
+        {"item": "specialized-workflow-architect", "quando": "especificar fluxos de sistema com todos os caminhos de falha"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "financas",
+      "grupo": "gestao",
+      "funcao": "Demonstrações financeiras, orçado x realizado, forecast, DCF",
+      "canonico": ["financial-analyst"],
+      "alternativas": [
+        {"item": "finance-fpa-analyst", "quando": "orçamento e análise de variações como subagente"},
+        {"item": "finance-financial-analyst", "quando": "não usar junto com a skill financial-analyst"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "rotina-executiva",
+      "grupo": "gestao",
+      "funcao": "Organizar a rotina de um executivo: reuniões, pendências, decisões",
+      "canonico": ["specialized-chief-of-staff"],
+      "alternativas": [
+        {"item": "project-management-meeting-notes-specialist", "quando": "só transformar transcrições em atas"},
+        {"item": "support-executive-summary-generator", "quando": "resumo executivo para diretoria"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "compras-fornecedores",
+      "grupo": "gestao",
+      "funcao": "Compras e gestão de fornecedores",
+      "canonico": ["procurement-optimizer", "vendor-management"],
+      "alternativas": [
+        {"item": "supply-chain-strategist", "quando": "cadeia de suprimentos e desenvolvimento de fornecedores"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "mudanca-organizacional",
+      "grupo": "gestao",
+      "funcao": "Conduzir mudanças e a comunicação delas",
+      "canonico": ["change-management-consultant"],
+      "alternativas": [
+        {"item": "internal-change-comms", "quando": "só a comunicação interna da mudança"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "pessoas-rh",
+      "grupo": "pessoas",
+      "funcao": "Estratégia de RH, cultura, saúde organizacional e seleção",
+      "canonico": ["chro-advisor"],
+      "alternativas": [
+        {"item": "org-health-diagnostic", "quando": "diagnóstico da saúde de uma equipe ou área"},
+        {"item": "culture-architect", "quando": "definir ou mudar a cultura"},
+        {"item": "interview-system-designer", "quando": "desenhar o processo seletivo"},
+        {"item": "capacity-planner", "quando": "dimensionar equipes"},
+        {"item": "hr-onboarding", "quando": "integração de novos funcionários (base EUA; validar CLT)"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "privacidade-compliance",
+      "grupo": "juridico",
+      "funcao": "Privacidade de dados e conformidade regulatória",
+      "canonico": ["data-privacy-officer"],
+      "alternativas": [
+        {"item": "engineering-privacy-engineer", "quando": "implementar os controles de privacidade no código"},
+        {"item": "support-legal-compliance-checker", "quando": "checagem geral de conformidade de operações e conteúdo"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "contratos",
+      "grupo": "juridico",
+      "funcao": "Revisar contratos e documentos jurídicos",
+      "canonico": ["legal-document-review"],
+      "alternativas": [
+        {"item": "master-agreement-generator", "quando": "redigir um contrato-padrão"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "propostas",
+      "grupo": "comercial",
+      "funcao": "Responder RFPs e montar propostas comerciais",
+      "canonico": ["rfp-responder"],
+      "alternativas": [
+        {"item": "sales-proposal-strategist", "quando": "construir a narrativa de vitória de uma proposta estratégica"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "pipeline-vendas",
+      "grupo": "comercial",
+      "funcao": "Previsão de vendas e saúde do pipeline",
+      "canonico": ["commercial-forecaster"],
+      "alternativas": [
+        {"item": "sales-pipeline-analyst", "quando": "diagnóstico do pipeline como subagente"},
+        {"item": "sales-deal-strategist", "quando": "qualificar e planejar um negócio específico (MEDDPICC)"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "prospeccao",
+      "grupo": "comercial",
+      "funcao": "Prospecção e sequências de abordagem",
+      "canonico": ["sales-outbound-strategist"],
+      "alternativas": [
+        {"item": "sales-discovery-coach", "quando": "preparar e conduzir reuniões de descoberta"},
+        {"item": "lead-intelligence", "quando": "pesquisar e enriquecer leads"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "posicionamento",
+      "grupo": "marketing",
+      "funcao": "Posicionamento, mensagem e plano de entrada no mercado",
+      "canonico": ["marketing-strategy-pmm"],
+      "alternativas": [
+        {"item": "brand-discovery", "quando": "definir a marca do zero"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "conteudo",
+      "grupo": "marketing",
+      "funcao": "Estratégia e produção de conteúdo: pilares, calendário, roteiros",
+      "canonico": ["head-of-content"],
+      "alternativas": [
+        {"item": "content-engine", "quando": "adaptar um conteúdo para várias plataformas"},
+        {"item": "marketing-content-creator", "quando": "não usar junto com head-of-content"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "redes-sociais",
+      "grupo": "marketing",
+      "funcao": "Operar redes sociais: posts, comunidade e métricas",
+      "canonico": ["social-media-manager"],
+      "alternativas": [
+        {"item": "marketing-social-media-strategist", "quando": "não usar junto com social-media-manager"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "linkedin",
+      "grupo": "marketing",
+      "funcao": "Posts, estratégia e perfil no LinkedIn",
+      "canonico": ["linkedin-content", "linkedin-strategy"],
+      "alternativas": [
+        {"item": "linkedin-profile", "quando": "revisar o perfil"},
+        {"item": "marketing-linkedin-content-creator", "quando": "não usar junto com as skills linkedin-*"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "revisao-texto",
+      "grupo": "marketing",
+      "funcao": "Revisar e melhorar textos",
+      "canonico": ["copy-editing"],
+      "alternativas": [],
+      "aprovado": false
+    },
+    {
+      "id": "seo",
+      "grupo": "marketing",
+      "funcao": "SEO técnico e de conteúdo",
+      "canonico": ["marketing-seo-specialist"],
+      "alternativas": [
+        {"item": "seo", "quando": "aplicar SEO na conversa principal enquanto edita o site"},
+        {"item": "marketing-ai-citation-strategist", "quando": "aparecer em respostas de ChatGPT, Claude e Perplexity (AEO)"},
+        {"item": "seo-specialist", "quando": "não usar junto com marketing-seo-specialist"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "campanhas",
+      "grupo": "marketing",
+      "funcao": "Mídia paga e análise de campanhas",
+      "canonico": ["campaign-analytics"],
+      "alternativas": [
+        {"item": "paid-media-ppc-strategist", "quando": "estruturar campanhas de busca e Performance Max"},
+        {"item": "paid-media-auditor", "quando": "auditar contas de Google, Meta ou Microsoft Ads"},
+        {"item": "marketing-email-strategist", "quando": "e-mail marketing e automação de ciclo de vida"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "design-interface",
+      "grupo": "design",
+      "funcao": "Desenhar interface e sistema visual",
+      "canonico": ["design-ui-designer"],
+      "alternativas": [
+        {"item": "design-ux-architect", "quando": "base técnica de CSS e orientação para quem implementa"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "pecas-visuais",
+      "grupo": "design",
+      "funcao": "Decks, posters e peças visuais",
+      "canonico": ["pptx"],
+      "alternativas": [
+        {"item": "canvas-design", "quando": "peça visual estática (PNG ou PDF)"},
+        {"item": "frontend-slides", "quando": "apresentação em HTML"},
+        {"item": "open-design", "quando": "use 'consultar.py itens open-design' e escolha 1 ou 2 skills; exige a ferramenta Open Design"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "video",
+      "grupo": "design",
+      "funcao": "Vídeo e motion feitos por código",
+      "canonico": ["hyperframes"],
+      "alternativas": [
+        {"item": "remotion-video-creation", "quando": "o projeto usa Remotion"},
+        {"item": "video-editing", "quando": "editar vídeo já gravado"}
+      ],
+      "aprovado": false
+    },
+    {
+      "id": "produtividade",
+      "grupo": "pessoal",
+      "funcao": "Organizar ideias, planejar o dia e testar ideias",
+      "canonico": ["capture", "deep-work", "roast"],
+      "alternativas": [],
+      "aprovado": false
+    },
+    {
+      "id": "produto-digital",
+      "grupo": "negocio",
+      "funcao": "Criar e gerir produtos digitais de baixo ticket",
+      "canonico": ["produto-digital", "gestor-de-produtos"],
+      "alternativas": [],
+      "aprovado": false
+    }
+  ]
+}

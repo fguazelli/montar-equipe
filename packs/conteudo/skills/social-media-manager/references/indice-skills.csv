@@ -1,0 +1,151 @@
+ID,Skill,Responsabilidade,Para que serve,Quando usar,Passa para
+SS-01,Auditoria Social,Estratégia Social,"Revisa todas as contas e posts recentes e aponta o que manter, corrigir e parar.","No começo, ou quando a publicação parece aleatória.","SS-04, AR-03"
+SS-02,Perfil de Público,Estratégia Social,"Descreve quem segue, quem deveria seguir e o que essas pessoas querem.",Antes de qualquer plano.,"SS-04, SS-03"
+SS-03,Seletor de Plataformas,Estratégia Social,Escolhe as plataformas que valem o tempo e o papel de cada uma.,Quando você está espalhado em plataformas demais.,"SS-09, CL-01"
+SS-04,Pilares de Conteúdo,Estratégia Social,Define de três a cinco temas sobre os quais a marca publica.,"No início, quando os posts parecem aleatórios, ou a cada trimestre.","CL-01, CW-02, CL-05"
+SS-05,Voz da Marca nas Redes,Estratégia Social,"Define como a marca soa nas redes, com exemplos.",Antes de escrever em volume.,CW-05
+SS-06,Análise de Concorrentes nas Redes,Estratégia Social,Destrincha as contas sociais de três concorrentes escolhidos.,A cada trimestre.,SS-04
+SS-07,Metas e KPIs Sociais,Estratégia Social,Define metas para as redes e os números que as acompanham.,A cada trimestre.,AR-01
+SS-08,Plano Social Trimestral,Estratégia Social,Transforma pilares e metas em um plano de 13 semanas.,No início de cada trimestre.,CL-01
+SS-09,Plano de Frequência de Postagem,Estratégia Social,Define a frequência de postagem em cada plataforma para a equipe que você tem.,Quando a equipe está sobrecarregada.,CL-09
+SS-10,Plano de Orçamento Social,Estratégia Social,"Divide tempo e dinheiro entre creators, ferramentas e impulsionamentos.",Ao planejar os gastos.,"AR-14, CR-08"
+SS-11,Plano de Monitoramento de Tendências,Estratégia Social,Define como e quando acompanhar tendências com segurança.,Mensalmente.,TT-04
+SS-12,Mapa de Funil Social,Estratégia Social,"Posiciona cada formato no primeiro contato, na consideração ou na decisão.",Quando os posts têm views mas não geram ação.,CW-03
+SS-13,Calendário de Campanhas,Estratégia Social,Mapeia campanhas e lançamentos ao longo do ano.,A cada trimestre.,CL-08
+SS-14,Política de Redes Sociais,Estratégia Social,Escreve as regras de quem publica o quê e como.,Antes de mais pessoas publicarem pela marca.,"CL-13, CM-05"
+SS-15,Revisão da Estratégia,Estratégia Social,"Revisa o trimestre e diz o que manter, mudar e parar.",No fim de cada trimestre.,"SS-08, AR-15"
+CL-01,Calendário Mensal,Calendário de Conteúdo,Monta um calendário mensal de postagens.,No início de cada mês.,CL-02
+CL-02,Plano Semanal de Conteúdo,Calendário de Conteúdo,Transforma o calendário nos posts desta semana.,Toda segunda-feira.,"CW-02, CL-10"
+CL-03,Gerador de Ideias,Calendário de Conteúdo,Produz 30 ideias de posts entre pilares e plataformas.,Quando o banco de ideias está acabando.,CL-04
+CL-04,Pontuador de Ideias,Calendário de Conteúdo,"Pontua ideias por aderência, facilidade e ligação com o produto.",Antes de as ideias entrarem no calendário.,CL-11
+CL-05,Planejador de Séries de Conteúdo,Calendário de Conteúdo,Planeja uma série recorrente com uma promessa e um formato.,Quando um post funciona e pode se repetir.,CL-01
+CL-06,Dias Temáticos,Calendário de Conteúdo,Define um tema para cada dia da semana.,Quando a semana está sem ritmo.,CL-02
+CL-07,Calendário de Datas e Sazonalidade,Calendário de Conteúdo,Mapeia feriados e épocas do ano que valem um post.,A cada trimestre.,CL-01
+CL-08,Plano da Semana de Lançamento,Calendário de Conteúdo,Planeja os posts da semana em torno de um lançamento.,Três semanas antes de um lançamento.,CR-05
+CL-09,Plano de Produção em Lote,Calendário de Conteúdo,Agrupa gravação e redação em sessões em lote.,Semanalmente ou mensalmente.,"IG-03, TT-03"
+CL-10,Briefing de Conteúdo,Calendário de Conteúdo,Escreve um briefing para um post ou vídeo.,Antes de qualquer post ser produzido.,"IG-03, TT-03"
+CL-11,Banco de Conteúdo,Calendário de Conteúdo,Mantém uma lista priorizada de ideias aprovadas.,Semanalmente.,CL-02
+CL-12,Plano de Reaproveitamento,Calendário de Conteúdo,Planeja como cada post é reutilizado em outras plataformas.,Semanalmente.,YF-15
+CL-13,Fluxo de Aprovação,Calendário de Conteúdo,Define quem confere os posts e até quando.,Quando posts atrasam ou saem sem conferência.,CW-14
+CL-14,Checklist de Materiais,Calendário de Conteúdo,Lista todos os materiais de que um post precisa antes de ir ao ar.,Antes de agendar.,CW-15
+CL-15,Revisão do Calendário,Calendário de Conteúdo,Revisa o último mês do calendário.,Mensalmente.,AR-10
+IG-01,Estratégia de Instagram,Instagram,"Define o papel, os pilares e os formatos do Instagram.",A cada trimestre.,IG-02
+IG-02,Redator de Hooks para Reels,Instagram,Escreve frases de abertura para Reels.,Antes de todo Reel.,IG-03
+IG-03,Roteirista de Reels,Instagram,Escreve um roteiro curto de Reel a partir de um hook.,Depois de escolhido o hook.,"IG-04, IG-09"
+IG-04,Briefing de Capa de Reels,Instagram,Faz o briefing da imagem de capa de um Reel.,Antes de postar um Reel.,IG-15
+IG-05,Redator de Carrossel,Instagram,Escreve o texto do carrossel slide a slide.,Para temas de salvamento e passo a passo.,IG-06
+IG-06,Briefing de Design de Carrossel,Instagram,Passa o briefing de um carrossel para o designer.,Depois que o texto do carrossel for aprovado.,IG-15
+IG-07,Plano de Stories,Instagram,Planeja uma semana de Stories.,Semanalmente.,IG-08
+IG-08,Ideias de Enquete e Quiz nos Stories,Instagram,Escreve enquetes e quizzes para os Stories.,Semanalmente.,CM-06
+IG-09,Redator de Legendas para Instagram,Instagram,Escreve legendas para posts do Instagram.,Antes de postar.,IG-10
+IG-10,Palavras-chave para Instagram,Instagram,Monta conjuntos de palavras-chave e hashtags para a busca do Instagram.,Mensalmente.,IG-09
+IG-11,Plano de Post em Collab,Instagram,Planeja posts em colab com creators ou parceiros.,Quando um parceiro compartilha o seu público.,CR-12
+IG-12,Plano de Canal de Transmissão,Instagram,Planeja mensagens para um canal de transmissão do Instagram.,Se a marca tem um canal.,CM-06
+IG-13,Auditoria de Perfil no Instagram,Instagram,"Revisa o perfil, a bio, os links e os destaques.",Trimestralmente.,IG-14
+IG-14,Plano de Destaques,Instagram,Planeja os Destaques dos Stories e as capas.,Depois da auditoria de perfil.,IG-07
+IG-15,Revisão de Post no Instagram,Instagram,Revisa um post do Instagram antes de ele ir ao ar.,Antes de todo post.,AR-02
+TT-01,Estratégia de TikTok,TikTok,"Define o papel, os pilares e os formatos do TikTok.",A cada trimestre.,TT-02
+TT-02,Redator de Hooks para TikTok,TikTok,Escreve frases de abertura para vídeos de TikTok.,Antes de todo vídeo.,TT-03
+TT-03,Roteirista de TikTok,TikTok,Escreve um roteiro curto de TikTok a partir de um hook.,Depois de escolhido o hook.,"TT-06, TT-07"
+TT-04,Checagem de Fit com Trends,TikTok,Decide se uma tendência combina com a marca.,Quando uma tendência parece tentadora.,TT-03
+TT-05,Escolha de Som,TikTok,Define regras para escolher sons e músicas.,Antes de postar um vídeo.,TT-15
+TT-06,Redator de Texto na Tela,TikTok,Escreve as palavras na tela linha a linha.,Depois que o roteiro estiver final.,TT-15
+TT-07,Redator de Legendas para TikTok,TikTok,Escreve legendas para o TikTok.,Antes de postar.,TT-13
+TT-08,Ideias de Stitch e Dueto,TikTok,Encontra ideias de vídeos de resposta usando stitch e dueto.,Semanalmente.,TT-03
+TT-09,Planejador de Séries no TikTok,TikTok,Planeja uma série recorrente de TikTok.,Quando um vídeo funciona.,TT-03
+TT-10,Plano de Live no TikTok,TikTok,Planeja uma live no TikTok.,Mensalmente ou em lançamentos.,CM-13
+TT-11,Carrosséis no Modo Foto,TikTok,Escreve carrosséis de fotos para o TikTok.,Para temas de passo a passo e listas.,TT-07
+TT-12,Vídeos-Resposta a Comentários,TikTok,Transforma comentários em vídeos de resposta.,Semanalmente.,TT-03
+TT-13,Palavras-chave de Busca no TikTok,TikTok,Monta conjuntos de palavras-chave para a busca do TikTok.,Mensalmente.,TT-07
+TT-14,Auditoria de Perfil no TikTok,TikTok,Revisa o perfil do TikTok.,Trimestralmente.,TT-01
+TT-15,Revisão de Post no TikTok,TikTok,Revisa um TikTok antes de ele ir ao ar.,Antes de todo post.,AR-02
+LI-01,Estratégia de LinkedIn,LinkedIn,"Define o papel, os pilares e os formatos do LinkedIn.",A cada trimestre.,LI-14
+LI-02,Redator de Posts do Fundador,LinkedIn,Escreve posts na voz do fundador.,Semanalmente.,LI-15
+LI-03,Plano da Página da Empresa,LinkedIn,Planeja os posts da página da empresa.,Mensalmente.,LI-15
+LI-04,Redator de Hooks para LinkedIn,LinkedIn,Escreve primeiras linhas para posts do LinkedIn.,Antes de todo post.,LI-02
+LI-05,Redator de Posts de História,LinkedIn,Escreve um post de história a partir de um momento real.,Semanalmente.,LI-15
+LI-06,Redator de Carrossel em Documento,LinkedIn,Escreve os slides de um post em documento.,Para temas de passo a passo.,IG-06
+LI-07,Ideias de Enquete no LinkedIn,LinkedIn,Escreve enquetes para o LinkedIn.,Mensalmente.,LI-14
+LI-08,Plano de Comentários,LinkedIn,Planeja comentários diários em posts relevantes.,Diariamente.,CM-14
+LI-09,Kit de Embaixadores (Funcionários),LinkedIn,Entrega à equipe posts para compartilhar com as próprias palavras.,Para lançamentos e posts importantes.,LI-14
+LI-10,Plano de Newsletter no LinkedIn,LinkedIn,Planeja uma newsletter no LinkedIn.,Mensalmente.,LI-14
+LI-11,Plano de Divulgação de Eventos,LinkedIn,Planeja posts em torno de um evento ou webinar.,Três semanas antes de um evento.,LI-14
+LI-12,Auditoria de Perfil no LinkedIn,LinkedIn,Revisa o perfil do fundador.,Trimestralmente.,LI-13
+LI-13,Reescrita de Título e Sobre,LinkedIn,Reescreve a headline e a seção Sobre.,Depois da auditoria de perfil.,LI-02
+LI-14,Plano Semanal de LinkedIn,LinkedIn,Planeja a semana de posts e comentários no LinkedIn.,Toda segunda-feira.,LI-02
+LI-15,Revisão de Post no LinkedIn,LinkedIn,Revisa um post do LinkedIn antes de ele ir ao ar.,Antes de todo post.,AR-02
+YF-01,Plano de Shorts,"YouTube, Facebook e Mais",Planeja um mês de YouTube Shorts.,Mensalmente.,YF-02
+YF-02,Roteirista de Shorts,"YouTube, Facebook e Mais",Escreve um roteiro de Shorts a partir de um hook.,Depois de escolhido o hook.,YF-03
+YF-03,Redator de Títulos de Shorts,"YouTube, Facebook e Mais",Escreve títulos para Shorts.,Antes de postar.,YF-05
+YF-04,Auditoria do Canal do YouTube,"YouTube, Facebook e Mais",Revisa a página do canal e os vídeos recentes.,Trimestralmente.,YF-01
+YF-05,Briefing de Thumbnail,"YouTube, Facebook e Mais",Faz o briefing de uma thumbnail.,Antes de postar um vídeo longo.,YF-04
+YF-06,Plano da Página do Facebook,"YouTube, Facebook e Mais",Planeja posts para uma página do Facebook.,Mensalmente.,YF-07
+YF-07,Redator de Posts do Facebook,"YouTube, Facebook e Mais",Escreve posts para o Facebook.,Semanalmente.,AR-02
+YF-08,Plano de Grupos do Facebook,"YouTube, Facebook e Mais",Planeja como administrar ou participar de grupos.,Trimestralmente.,CM-11
+YF-09,Plano de Reels do Facebook,"YouTube, Facebook e Mais",Planeja Reels para o Facebook.,Mensalmente.,YF-15
+YF-10,Redator de Posts para o X,"YouTube, Facebook e Mais",Escreve posts curtos para o X.,Semanalmente.,YF-12
+YF-11,Redator de Threads para o X,"YouTube, Facebook e Mais",Escreve uma thread para o X.,Quando uma ideia tem várias partes.,YF-12
+YF-12,Plano de Respostas no X,"YouTube, Facebook e Mais",Planeja respostas a contas relevantes no X.,Diariamente.,CM-14
+YF-13,Plano de Pins do Pinterest,"YouTube, Facebook e Mais",Planeja pins com títulos e descrições.,Se o Pinterest for uma plataforma escolhida.,AR-02
+YF-14,Redator de Posts para o Threads,"YouTube, Facebook e Mais",Escreve posts para o Threads.,Semanalmente.,AR-02
+YF-15,Adaptador Multiplataforma,"YouTube, Facebook e Mais",Transforma uma ideia de post em uma versão nativa para cada plataforma.,Sempre que um post for aprovado e deva rodar em outros lugares.,"CL-12, CW-05, AR-02"
+CW-01,Biblioteca de Fórmulas de Legenda,Legendas e Copy,Guarda estruturas de legenda que funcionam para a marca.,Mensalmente.,CW-15
+CW-02,Banco de Hooks,Legendas e Copy,Escreve 20 frases de abertura para um pilar.,Antes de escrever qualquer post.,"YF-15, IG-03, TT-03"
+CW-03,Redator de Chamadas para Ação,Legendas e Copy,Escreve chamadas para ação para cada objetivo.,Antes de postar.,CW-15
+CW-04,Encurtador de Legendas,Legendas e Copy,Corta uma legenda sem perder o sentido.,Quando uma legenda fica longa demais.,CW-15
+CW-05,Verificador de Tom,Legendas e Copy,Confere um rascunho com a voz da marca.,Antes de postar.,CW-15
+CW-06,Guia de Emojis e Formatação,Legendas e Copy,"Define regras para emojis, quebras de linha e símbolos.",Quando os posts parecem bagunçados.,CW-05
+CW-07,Redator de Bios,Legendas e Copy,Escreve bios para cada plataforma.,Trimestralmente.,IG-13
+CW-08,Redator de Posts de Produto,Legendas e Copy,Escreve posts sobre um produto ou funcionalidade.,Para lançamentos e atualizações.,CW-14
+CW-09,Redator de Anúncios e Novidades,Legendas e Copy,Escreve posts para novidades e marcos.,Quando há novidade.,CW-14
+CW-10,Legendas de Bastidores,Legendas e Copy,Escreve legendas para posts de bastidores.,Semanalmente.,CW-15
+CW-11,Legendas de Histórias de Clientes,Legendas e Copy,Escreve legendas para histórias de clientes que você tem com autorização.,Quando um cliente compartilha uma história.,CW-14
+CW-12,Redator de Posts de Sorteio,Legendas e Copy,Escreve um post de sorteio com regras claras.,Antes de um sorteio.,CW-14
+CW-13,Redator de Posts Promocionais,Legendas e Copy,Escreve posts para ofertas e descontos.,Para promoções.,CW-14
+CW-14,Verificador de Alegações,Legendas e Copy,Encontra alegações que precisam de comprovação.,Antes de qualquer post com uma alegação.,CW-15
+CW-15,Revisão de Legendas,Legendas e Copy,Revisa uma legenda antes de ela ir ao ar.,Antes de postar.,AR-02
+CR-01,Plano do Programa de Creators,Creators e Parcerias,"Planeja quantos creators, o que eles produzem e como são pagos.",Antes de trabalhar com creators.,CR-02
+CR-02,Localizador de Creators,Creators e Parcerias,Define o perfil de creator e onde procurar.,Ao montar uma lista de creators.,CR-03
+CR-03,Avaliador de Fit de Creators,Creators e Parcerias,Pontua um creator em relação ao perfil.,Antes da abordagem.,CR-04
+CR-04,DMs de Abordagem a Creators,Creators e Parcerias,Escreve as primeiras mensagens para creators.,Depois que a pontuação de aderência passar.,CR-05
+CR-05,Briefing de Creator,Creators e Parcerias,Escreve um briefing a partir do qual o creator consiga gravar.,Antes de qualquer creator gravar.,CR-06
+CR-06,Roteirista de UGC,Creators e Parcerias,Escreve roteiros abertos que soam como um usuário de verdade.,Com todo briefing.,CR-07
+CR-07,Lista de Takes de UGC,Creators e Parcerias,Lista as cenas a serem captadas.,Com todo briefing.,CR-13
+CR-08,Verificador de Cachê,Creators e Parcerias,Confere um valor cotado em relação ao escopo e ao orçamento.,Quando um creator passa um valor.,CR-09
+CR-09,Direitos de Uso,Creators e Parcerias,Lista os direitos a acordar antes de o conteúdo ser usado.,Antes de fechar com um creator.,CR-15
+CR-10,Plano de Gifting,Creators e Parcerias,Planeja o envio de produtos para creators.,Quando o orçamento é pequeno.,CR-04
+CR-11,Programa de Embaixadores,Creators e Parcerias,Planeja um programa de longo prazo para os melhores creators.,Quando creators têm bom desempenho ao longo de meses.,CR-14
+CR-12,Localizador de Parcerias entre Marcas,Creators e Parcerias,Encontra marcas para fazer parceria.,Trimestralmente.,IG-11
+CR-13,Revisão de Conteúdo de Creators,Creators e Parcerias,Revisa os rascunhos dos creators em relação ao briefing.,Quando os rascunhos chegam.,CR-14
+CR-14,Scorecard de Creators,Creators e Parcerias,Pontua cada creator todo mês.,Mensalmente.,CR-11
+CR-15,Repasse do Orgânico para o Pago,Creators e Parcerias,Prepara os vencedores orgânicos para o time de mídia paga.,Quando um post supera a sua mediana.,AR-14
+CM-01,Banco de Respostas a Comentários,Comunidade e DMs,Escreve respostas para os tipos comuns de comentário.,Antes de uma semana movimentada.,CM-14
+CM-02,Modelos de Resposta a DMs,Comunidade e DMs,Redige respostas para as mensagens mais comuns.,Semanalmente.,CM-14
+CM-03,Respostas a Perguntas Frequentes,Comunidade e DMs,Escreve respostas para as perguntas frequentes.,Mensalmente.,CM-01
+CM-04,Respostas a Comentários Negativos,Comunidade e DMs,Redige respostas calmas a críticas.,Quando aparecem comentários negativos.,CM-05
+CM-05,Plano de Resposta a Crises,Comunidade e DMs,Planeja as respostas quando algo dá errado em público.,"Antes de uma crise, e depois no dia.",SS-14
+CM-06,Provocações para a Comunidade,Comunidade e DMs,Escreve perguntas que convidam a responder.,Semanalmente.,CM-15
+CM-07,Programa de Superfãs,Comunidade e DMs,Planeja como recompensar e dar destaque aos melhores fãs.,Quando surgem fãs frequentes.,CM-09
+CM-08,Escuta Social,Comunidade e DMs,Agrupa o que as pessoas dizem sobre a marca.,Semanalmente.,CM-15
+CM-09,Repostagem de Conteúdo de Clientes,Comunidade e DMs,Define regras para repostar posts de clientes.,Quando clientes marcam a marca.,CL-12
+CM-10,Respostas a Avaliações,Comunidade e DMs,Redige respostas a avaliações.,Semanalmente.,CM-15
+CM-11,Diretrizes da Comunidade,Comunidade e DMs,Escreve regras para comentários e grupos.,Antes de abrir uma comunidade.,CM-12
+CM-12,Regras de Moderação,Comunidade e DMs,"Define o que ocultar, apagar, responder ou escalar.",Antes de períodos movimentados.,CM-14
+CM-13,Plano de Resposta dos Creators,Comunidade e DMs,Planeja como os creators respondem aos comentários dos próprios posts.,Com todo post de creator.,CR-05
+CM-14,Rotina Diária de Engajamento,Comunidade e DMs,Define um bloco diário de 15 minutos para respostas e comentários.,Diariamente.,CM-15
+CM-15,Relatório da Comunidade,Comunidade e DMs,Resume a saúde da comunidade todo mês.,Mensalmente.,AR-10
+AR-01,Especificação de KPIs Sociais,Análises e Relatórios,Define cada métrica e como ela é lida.,Antes de reportar.,AR-09
+AR-02,Revisão de Desempenho de Post,Análises e Relatórios,Revisa um post em relação à sua mediana.,Depois que o post rodou por 48 horas.,AR-03
+AR-03,Localizador de Formatos Vencedores,Análises e Relatórios,Descobre quais formatos e pilares superam a mediana.,Semanalmente.,CL-02
+AR-04,Revisão de Desempenho de Hooks,Análises e Relatórios,Compara hooks pelos números iniciais de visualização ou leitura.,Semanalmente.,CW-02
+AR-05,Notas do Gráfico de Retenção,Análises e Relatórios,Lê em que ponto os espectadores abandonam.,Para todo vídeo do qual vale aprender.,TT-02
+AR-06,Teste de Horário de Postagem,Análises e Relatórios,Testa horários de postagem de forma limpa.,Uma vez por trimestre.,AR-12
+AR-07,Revisão de Crescimento de Seguidores,Análises e Relatórios,Revisa a variação de seguidores e de onde ela veio.,Mensalmente.,AR-10
+AR-08,Rastreamento de Cliques e Conversões,Análises e Relatórios,Define links e tags para ver cliques e cadastros.,Antes de qualquer campanha.,AR-10
+AR-09,Relatório Semanal de Redes Sociais,Análises e Relatórios,Resume a semana em uma página.,Toda segunda-feira.,"AR-03, CL-02"
+AR-10,Revisão Mensal de Redes Sociais,Análises e Relatórios,Revisa o mês em relação às metas.,Mensalmente.,SS-15
+AR-11,Benchmark de Concorrentes,Análises e Relatórios,Compara os seus números públicos com os dos concorrentes que você acompanha.,Trimestralmente.,SS-06
+AR-12,Registro de Testes Sociais,Análises e Relatórios,Mantém um registro de todos os testes feitos nas redes.,Continuamente.,AR-13
+AR-13,Planejador de Experimentos,Análises e Relatórios,Desenha um teste limpo para as redes sociais.,Antes de mudar um hábito.,AR-12
+AR-14,Seletor de Impulsionamento,Análises e Relatórios,Escolhe posts orgânicos para impulsionar com mídia paga.,Semanalmente.,CR-15
+AR-15,Roadmap Social,Análises e Relatórios,Define as prioridades do próximo trimestre.,No fim de cada trimestre.,SS-08
