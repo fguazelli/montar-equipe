@@ -1,7 +1,7 @@
 # Catálogo
 
 Gerado por `scripts/gerar-catalogo.py`. Não edite à mão.
-**Total:** 357 agentes, 670 skills, 99 comandos e 121 arquivos de regras em 60 packs.
+**Total:** 361 agentes, 672 skills, 99 comandos e 121 arquivos de regras em 61 packs.
 
 
 ## Mapa de funções
@@ -1689,6 +1689,27 @@ Fonte: plugins de terceiros (redistribuição permitida), traduzidos
 | `digital-product` | Crie um produto digital low-ticket vendável (guia, desafio de 30 dias, workbook, swipe file, pacote de templates) para um personagem influenciador de IA ou creator. Use quando o usuário quiser monetizar um personagem co… |
 | `influencer-content-engine` | Gera um plano de conteúdo embasado em pesquisa E transforma as ideias escolhidas em roteiros prontos para gravar, para um influenciador de IA ou personagem de criador sem rosto, em um único pipeline contínuo. Use sempre… |
 | `ugc-influencer-video` | O método completo da casa para escrever prompts de vídeo de influenciador de IA (Seedance 2.5 / Higgsfield) para conteúdo falso-UGC conduzido por personagem: clipes falados com voz travada, clipes de entrevista com entr… |
+
+## lancamento-trafego
+
+Lançamento de produto digital e tráfego pago no Meta Ads para o Brasil: skills especialista-lancamento e gestor-trafego-meta e 4 agentes de tráfego.  
+Fonte: próprio
+
+### Agentes
+
+| Arquivo | Nome | Descrição |
+|---|---|---|
+| `trafego-analista` | trafego-analista | Analisa resultados de campanhas do Meta Ads a partir de números colados, CSV ou arquivo exportado e recomenda o que manter, ajustar ou pausar. Use para relatório, diagnóstico e otimização. |
+| `trafego-criativo` | trafego-criativo | Cria ângulos, copies, roteiros de vídeo, briefing de arte e formulário de leads para anúncios no Facebook e Instagram. Use quando faltar o conteúdo do anúncio ou quando o criativo estiver cansado. |
+| `trafego-estrategista` | trafego-estrategista | Define a estratégia de uma campanha de Meta Ads (objetivo, destino, públicos, verba, metas) a partir de um briefing. Use antes de criar anúncios ou quando o usuário perguntar como e quanto investir. |
+| `trafego-montador` | trafego-montador | Converte plano e criativos aprovados em ficha de lançamento de Meta Ads e revisa erros antes de publicar. Use depois da estratégia e das copies, ou para auditar uma configuração. |
+
+### Skills
+
+| Skill | Descrição |
+|---|---|
+| `especialista-lancamento` | Especialista em lançamento de produto digital (curso, mentoria, comunidade, infoproduto) com janela de vendas: método de 30 dias, com evento ao vivo, desafio sem ao vivo ou lançamento semente, inclusive produto barato e… |
+| `gestor-trafego-meta` | Use para tráfego pago no Meta Ads (Facebook, Instagram, WhatsApp): anúncio, campanha, impulsionar post, público, verba, leads, CPL, ROAS ou copy de anúncio, em negócios brasileiros. Entrega plano, criativos, ficha de la… |
 
 ## open-design
 

@@ -503,6 +503,15 @@
     "commands": 0,
     "rules": 0
   },
+  "lancamento-trafego": {
+    "descricao": "Lançamento de produto digital e tráfego pago no Meta Ads para o Brasil: skills especialista-lancamento e gestor-trafego-meta e 4 agentes de tráfego.",
+    "fonte": "próprio",
+    "grupo": "negocios",
+    "agents": 4,
+    "skills": 2,
+    "commands": 0,
+    "rules": 0
+  },
   "open-design": {
     "descricao": "Open Design: decks, posters, landing pages, brand kits, design reviews, templates de vídeo e dezenas de estilos visuais.",
     "fonte": "open-design",
